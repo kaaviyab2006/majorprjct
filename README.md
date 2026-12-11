@@ -26,7 +26,6 @@ voice input, AI setup, commands, tests and troubleshooting.
 You need **Python 3.10+** (3.12 or newer recommended) and **Chrome or Edge**.
 
 ```bash
-git clone https://github.com/vishnukumar1802/AquaAlert.git
 cd AquaAlert
 python install.py      # one-time setup: venv, packages, .env, database, demo data
 python run.py          # starts the server and opens http://127.0.0.1:8000
